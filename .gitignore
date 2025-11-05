@@ -1,0 +1,26 @@
+# === БЭКАПЫ И ЛОГИ ===
+/production/backups/
+*.tar.gz
+*.log
+
+# === SYSTEMD / LOGROTATE КОПИИ ===
+/etc/systemd/system/*.service
+/etc/systemd/system/*.timer
+/etc/logrotate.d/backup
+
+# === ВРЕМЕННЫЕ И СИСТЕМНЫЕ ФАЙЛЫ ===
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === IDE / РЕДАКТОРЫ ===
+.vscode/
+.idea/
+*.iml
+
+# === ЛОКАЛЬНЫЕ НАСТРОЙКИ ===
+.env
+*.local
+config/

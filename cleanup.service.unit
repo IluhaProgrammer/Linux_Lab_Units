@@ -1,0 +1,13 @@
+[Unit]
+Description=Cleanup for backups
+After=network.target
+
+[Service]
+User=root
+ExecStart=/scripts/backup/cleaning.sh
+StandardOutput=journal
+StandardError=journal
+Type=oneshot
+
+[Install]
+WantedBy=multi-user.target

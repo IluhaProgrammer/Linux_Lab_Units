@@ -1,0 +1,13 @@
+[Unit]
+Description=Backup for etc to my directory
+After=network.target
+
+[Service]
+ExecStart=/scripts/backup/backup.sh
+User=root
+Type=oneshot
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
